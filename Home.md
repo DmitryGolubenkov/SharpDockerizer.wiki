@@ -14,7 +14,7 @@ SharpDockerizer can:
 ## Installation
 Simply download the latest stable version from GitHub and unzip it to its own folder. SharpDockerizer will create some folders and files during execution.
 
-If you want to get the latest features - you can `clone` the repository and built it. Most of the time it will compile. But there can be bugs. And new features. With bugs.
+If you want to get the latest features - you can `clone` the repository and build it using `dotnet build`, Visual Studio, JetBrains Rider etc. Most of the time it will compile. But there can be bugs. And new features. With bugs.
 
 ## Bugs?
 SharpDockerizer is not a perfect app, so it can sometimes randomly crash even without an error message. If you see that the application doesn't work as expected - you can use log files in `log/` folder to determine the cause. Also you can provide this information in GitHub issues so that the bug could be fixed in future. 
